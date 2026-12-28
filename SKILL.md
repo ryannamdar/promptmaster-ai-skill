@@ -1,5 +1,5 @@
 ---
-name: promptmaster
+name: promptmaster-ai-skill
 description: Design, improve, debug, adapt, and evaluate high-quality prompts for language models, coding assistants, research agents, image and video generators, and AI workflows.
 license: MIT
 ---
